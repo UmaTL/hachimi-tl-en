@@ -1,0 +1,47 @@
+{
+  "windows": {
+    "bundle_name": "DAEDOY2T2I7FYDI5OOEUMO7I24XPIQBK"
+  },
+  "android": {
+    "bundle_name": "IR7FWWTUKQGLWIPVGW6B6VKTVU537TNP"
+  },
+  "data": {
+    "an_root": {
+      "motion_parameter_list": {
+        "1": {
+          "text_param_list": {
+            "0": {
+              "text": ""
+            },
+            "1": {
+              "text": "Still to refine:",
+              "position_offset": {
+                "x": 15.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          }
+        },
+        "2": {
+          "text_param_list": {
+            "0": {
+              "text": "All done!"
+            }
+          }
+        },
+        "3": {
+          "text_param_list": {
+            "0": {
+              "position_offset": {
+                "x": 77.0,
+                "y": 0.0,
+                "z": 0.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
