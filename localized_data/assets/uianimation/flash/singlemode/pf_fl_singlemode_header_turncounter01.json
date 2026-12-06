@@ -17,7 +17,12 @@
       "5": {
         "text_param_list": {
           "0": {
-            "text": "Today"
+            "text": "Goal",
+            "scale": {
+                "x": 0.75,
+                "y": 0.75,
+                "z": 1.0
+              }
           }
         }
       },
