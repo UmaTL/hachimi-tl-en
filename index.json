@@ -359,6 +359,36 @@
       "size": 236762
     },
     {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_act_progress_text00/tx_uTex_fl_singlemode_festa_act_progress_text00_0.diff.png",
+      "hash": "8ab96e59814f7981cae84df01c17ff0e0212233194b03628f27edd245965b99a",
+      "size": 153426
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_acttraining_available00/tx_uTex_fl_singlemode_festa_festraining_available00_0.diff.png",
+      "hash": "e5be6f11a1dd12327208a5ff4a6fbc18dec894cb011920a6277f8c0d7460ec6a",
+      "size": 54601
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_advice_add01/tx_uTex_fl_singlemode_festa_advice_add01_0.diff.png",
+      "hash": "7656ffe09d8ef29b4d7187101c75e3f98b75485835886338e220cf9a4219ba50",
+      "size": 58198
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_btn_trainingmenu01/tx_uTex_fl_singlemode_festa_btn_trainingmenu01_0.diff.png",
+      "hash": "04c6927c4ca2bf19263c27c7ecb2dc720a4d0059fe880d8c9a91aedb88fb7c88",
+      "size": 5435
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_expectation_level00/tx_uTex_fl_singlemode_festa_expectation_level00_0.diff.png",
+      "hash": "9c4e48b1002311eb0e6389c5efac43b4317de6d25f7c9c04402b0ad970bbf353",
+      "size": 84951
+    },
+    {
+      "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_festa_trainingmenu_base00/tx_uTex_fl_singlemode_festa_trainingmenu_base00_0.diff.png",
+      "hash": "63cea3ce97931d88e34c8fb96accf1ae229bc86389bd77b1de3703520a0de3d6",
+      "size": 8776
+    },
+    {
       "path": "assets/an_texture_sets/as_uMeshParam_fl_singlemode_free_header_turncounter00/tx_uTex_fl_singlemode_free_header_turncounter00_0.diff.png",
       "hash": "3b3387744cdf8d27aaae310e7cad0d8ff34e9dd5f367bbcc8b7932a435f21a3b",
       "size": 2954
@@ -800,7 +830,7 @@
     },
     {
       "path": "assets/atlas/campaign/campaign.json",
-      "hash": "f97cb4b008f97b30deabdd0d6685a2f081978229a77f985761da468bf7c23b48",
+      "hash": "81c0ccff51b96f3256fcc3a2e8ac06bb79a1af003c734e0b132e2ca7840d9589",
       "size": 150
     },
     {
@@ -810,7 +840,7 @@
     },
     {
       "path": "assets/atlas/challengematch/challengematch.json",
-      "hash": "28394ffddc49de51c1b9b90e0b94a98c0a5c7cf521e859515d62340ea59bbc3b",
+      "hash": "5c8b9a0225be39777d56378aa598815acdfdc8aea8da76fc66812b7588444691",
       "size": 150
     },
     {
@@ -880,7 +910,7 @@
     },
     {
       "path": "assets/atlas/mission/mission.json",
-      "hash": "3c99f63d578c83b0ff8c318a0b7362c5b69aea630d2d17a9a4c2b44e3f6a69ef",
+      "hash": "776acb6c6b49ee5800d5b986e3da29e526c2cd4a202a4d74d857cf75a1379e4b",
       "size": 150
     },
     {
@@ -890,7 +920,7 @@
     },
     {
       "path": "assets/atlas/photostudio/photostudio.json",
-      "hash": "c4b6dcd5f07da04756ca1d6f8ee6fbfe971e0761a85e9ab2f737bb7d6b92311d",
+      "hash": "256922c33070651ced34facb29c6b3b8d38fa0c3f85d6e1a1bb51cdc29ab3ddd",
       "size": 150
     },
     {
@@ -925,7 +955,7 @@
     },
     {
       "path": "assets/atlas/raceorder/raceorder.json",
-      "hash": "0fe73142c88beb7de457a623ebbf05c74af5db3763b9479a0199fea56f37fd8b",
+      "hash": "aae6fe301b0ef860117c722297d27da57862818ee99cd7ad3439c93bd759fd90",
       "size": 150
     },
     {
@@ -940,7 +970,7 @@
     },
     {
       "path": "assets/atlas/roommatch/roommatch.json",
-      "hash": "1bd973cc2e59393a67fe35a7c07ccffdd63bf4b839cda392d808f2759b8e5abb",
+      "hash": "f61bc8a4907194bed9e2c23e3a116a05e8fbd8aaac0413757e0cabf6573e9978",
       "size": 150
     },
     {
@@ -960,7 +990,7 @@
     },
     {
       "path": "assets/atlas/single/single.json",
-      "hash": "2f0f1e71bdaca01b56cd0c8db94588c51c6339ba4e2f16ec4af1a8ccb74b44e9",
+      "hash": "4e6156128663ee2a37fdb8699f636dea4434e26792a99f84603e91ddf4ef24b0",
       "size": 150
     },
     {
@@ -994,6 +1024,16 @@
       "size": 150
     },
     {
+      "path": "assets/atlas/singlemodescenariofesta/singlemodescenariofesta.diff.png",
+      "hash": "8813dcea9e3f56f7e7eeee1206daf9a090e2208e6860884487c37b3bdc789dc4",
+      "size": 110641
+    },
+    {
+      "path": "assets/atlas/singlemodescenariofesta/singlemodescenariofesta.json",
+      "hash": "43ab8ce1c8141145f495c3026424b501bc4cc60dfa0f3c41e065ae5774dc7f11",
+      "size": 150
+    },
+    {
       "path": "assets/atlas/singlemodescenariofree/singlemodescenariofree.diff.png",
       "hash": "bc31287460d51b2d7873c65053f9ae3384a54066061234e6901ba72f4ad44ea5",
       "size": 377615
@@ -1010,7 +1050,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariolegend/singlemodescenariolegend.json",
-      "hash": "cb79c42d696b9e51d58bca3a76d5678ef24ce05659d5c6807e581df32675e080",
+      "hash": "f319d1d897ea6715f1c8991e913256df3c5299aefcbeaa52437fb28bada56057",
       "size": 150
     },
     {
@@ -1050,7 +1090,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariopioneerfacilityicon/singlemodescenariopioneerfacilityicon.json",
-      "hash": "f53f8404173d1a5cbc9d35275111a60f2d339df2a2ce46b6ee6ed8ed644aa4f5",
+      "hash": "96af4a3c3017b9901d7eed0883ac4317a726a4466c1a29ab5370027507aa572d",
       "size": 150
     },
     {
@@ -1070,7 +1110,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenariosport/singlemodescenariosport.json",
-      "hash": "a91af49ded2f3014efef5721997ae6208ea454823e205e9f2b9d679aca86e1c2",
+      "hash": "326dbd8348592a96d57410df1bc712e7374b1c71a3b694ee6928cf0057cdcf9f",
       "size": 150
     },
     {
@@ -1080,7 +1120,7 @@
     },
     {
       "path": "assets/atlas/singlemodescenarioteamrace/singlemodescenarioteamrace.json",
-      "hash": "9b0169a9c73c5f37899eb187dc6b15db7b5fc713396eec6383d8e9a00f7f7785",
+      "hash": "c7f1c5593eb2fb1bfd8059f158f0941c547f6946e6ff43d33a42fc1904497653",
       "size": 150
     },
     {
@@ -1120,7 +1160,7 @@
     },
     {
       "path": "assets/atlas/storyevent/storyevent.json",
-      "hash": "e2d0372569aa28159db3bbc66b056669fc5f089af944891b49a5c5d59909c504",
+      "hash": "835cb93cbdb2aae2ef1b27a165b5d95c04509c23ff8d6815b39a9734f932c1c5",
       "size": 150
     },
     {
@@ -1130,7 +1170,7 @@
     },
     {
       "path": "assets/atlas/teambuilding/teambuilding.json",
-      "hash": "0eb746a6358499840140a58a6288b5ce5be4ea4059478076b59906e4209d48d4",
+      "hash": "b44f1d48af76729dc3adc9970a78e687f97a32868913d1c847083b5ead30a88f",
       "size": 150
     },
     {
@@ -1160,7 +1200,7 @@
     },
     {
       "path": "assets/atlas/trainingreport/trainingreport.json",
-      "hash": "da18a0c512a1908b8c990acba402d474882dcfe46c1db1b637608622ef76d7d6",
+      "hash": "77a0ca821e42d25b3f239895b89161ea601b3f75444abb977216c244588b50b3",
       "size": 150
     },
     {
@@ -1170,7 +1210,7 @@
     },
     {
       "path": "assets/atlas/transferevent/transferevent.json",
-      "hash": "907c39887c91b6221437afcf5ac1d3f5f607abc462f540550f9fd26b9e952293",
+      "hash": "e1ce4f7c1929d7981a7f4c35517946b93a5506ef4f8463343f613136e4b4360f",
       "size": 150
     },
     {
@@ -1180,7 +1220,7 @@
     },
     {
       "path": "assets/atlas/umamusume/umamusume.json",
-      "hash": "7ded01cd44784ef19f254925ff052e031d99344a88b1f1345e7c13b4b4584e1f",
+      "hash": "356827f2c45ee8859db4a85df41bcb3044165dc9ca15bbff4394d602f77b383d",
       "size": 150
     },
     {
@@ -1190,7 +1230,7 @@
     },
     {
       "path": "assets/atlas/walking/walking.json",
-      "hash": "ac98685306fd537f6bdae4e1e132f5db4e40c77b4b6f12e2a0b38ed88a639082",
+      "hash": "df3b13ccda47bbdca7bbba5d60a6ed8d1cea5a0b1e47cf61a76e6e77d2b7fec6",
       "size": 150
     },
     {
@@ -8334,6 +8374,11 @@
       "size": 2252
     },
     {
+      "path": "assets/story/data/08/0000/storytimeline_080000015.json",
+      "hash": "1b1e539648f39a4c1bc2d1278fca975b1a2fd249549a0fc5dad92a4a8ede1d43",
+      "size": 1651
+    },
+    {
       "path": "assets/story/data/09/0001/storytimeline_090001001.json",
       "hash": "bae75841c76a1fff56f3883765838e38f7e4be50cc841415f07704b319939a92",
       "size": 6398
@@ -10520,8 +10565,8 @@
     },
     {
       "path": "assets/story/data/50/1135/storytimeline_501135104.json",
-      "hash": "d05ede94e2ee83a814cde66751b6c14c94472b9fa9d251c0a876dde373d23e94",
-      "size": 9253
+      "hash": "81bcf6e1e7de760a482f0040f58c0525f0156bfe3db10f96d5e265a90233ed65",
+      "size": 9254
     },
     {
       "path": "assets/story/data/50/1135/storytimeline_501135107.json",
@@ -19004,6 +19049,36 @@
       "size": 150
     },
     {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_act_progress_text00.json",
+      "hash": "b63ef9ab2ff9659c77ba041b092a3893d46f2837e3e9391f334f700dae7a639d",
+      "size": 150
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_acttraining_available00.json",
+      "hash": "b1dd3d8ba17d11502501da60e8c6588a51482006d89b265e9abffa1eeb8199a3",
+      "size": 150
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_advice_add01.json",
+      "hash": "5bc6dfb7c963996bb96a34e511e0fdbf3dbc724e45bf9e549cc462dfa25fbfed",
+      "size": 150
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_btn_trainingmenu01.json",
+      "hash": "d7094317f94925f312bca103e9133c82cf830ad9261f9558eb811f889dd27ea9",
+      "size": 150
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_expectation_level00.json",
+      "hash": "3a5a58d176253fca545b34d1448ccbe533d05d215558d90e948e4965d2e0a62d",
+      "size": 150
+    },
+    {
+      "path": "assets/uianimation/flash/singlemode/festa/pf_fl_singlemode_festa_trainingmenu_base00.json",
+      "hash": "5fa1e85392ef38f4d5bfb3d2c6ad5066eb0eb9e5016114846a91b2562d8e4294",
+      "size": 150
+    },
+    {
       "path": "assets/uianimation/flash/singlemode/free/pf_fl_singlemode_free_header_turncounter00.json",
       "hash": "fa0570eb990259885c474f74e0581d056c6616ce9e6630b94a53b4aa9c040938",
       "size": 554
@@ -19255,8 +19330,8 @@
     },
     {
       "path": "assets/uianimation/flash/singlemode/pf_fl_singlemode_header_turncounter01.json",
-      "hash": "81cc633cf159e6a779ae0e03d912cc6a54127fe0a04e7c5554783f6fa4933724",
-      "size": 1300
+      "hash": "94a1141642923dbaa45ca3503dfce2cd357e3b474e6a8db1b6c7476e0d8c1a31",
+      "size": 1418
     },
     {
       "path": "assets/uianimation/flash/singlemode/pf_fl_singlemode_hint00.json",
@@ -19569,6 +19644,11 @@
       "size": 1149
     },
     {
+      "path": "assets/uianimation/flashcombine/action/singlemode/festa/fa_singlemode_festa_expectation_level00.json",
+      "hash": "97336fd6f256bd6dc793a6da64685e08e23c2453e73d536b78bb392da3e68d91",
+      "size": 929
+    },
+    {
       "path": "assets/uianimation/flashcombine/action/singlemode/onsen/fa_singlemode_onsen_ryokan_rank00.json",
       "hash": "91567019010825284312234479cb28ad8ec41ea8839a12b88a80252ef4270575",
       "size": 1197
@@ -19580,8 +19660,8 @@
     },
     {
       "path": "character_system_text_dict.json",
-      "hash": "bbc0b09b618b1bc6eeb0a31153e81a1306999494bae3c58da08b95fcaae2d255",
-      "size": 1020851
+      "hash": "b2117312ec0c0db5128a5dfb6becb958ae9cf78d6c1ae99372d6493b0ee8072e",
+      "size": 1023614
     },
     {
       "path": "config.json",
@@ -19590,8 +19670,8 @@
     },
     {
       "path": "hashed_dict.json",
-      "hash": "5a1669596df7297b44205cdd407005c9d91bc38675d2b41b4d881f8df43d32cb",
-      "size": 15267
+      "hash": "cd49703310870ebfb5dab2ccdead26d980684d36e32a0ab74b0abf9fa11db711",
+      "size": 15309
     },
     {
       "path": "includes_android",
@@ -19610,8 +19690,8 @@
     },
     {
       "path": "localize_dict.json",
-      "hash": "07bb75b1da19cbb7079b42d60d029f8dcfcd95cac408d6b1eb8b118394cdabf6",
-      "size": 455991
+      "hash": "2260f3ec255b5a6402fdfd1935fd5d667e608164d57fbdea7c493131388d738f",
+      "size": 458799
     },
     {
       "path": "race_jikkyo_comment_dict.json",
@@ -19625,8 +19705,8 @@
     },
     {
       "path": "text_data_dict.json",
-      "hash": "aea304e4157058aa3767d9b61351c91e6831e1529477d66ad6985e6952373c05",
-      "size": 3556985
+      "hash": "5279e693c8ec1c7ff938c904354fed20258c60b2a3daa89db0c6c54748b34830",
+      "size": 3556895
     }
   ]
 }
