@@ -1,0 +1,271 @@
+{
+  "title": "First Encounter with a Northern Uma Musume",
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "text": "The Hidaka Mountains——often referred to as the \n\"Backbone of Hokkaido\"——stretch for about 150km through \nthe Hidaka region down to Cape Erimo in the south."
+    },
+    {
+      "text": "I'd come on an extended trip to visit one mountain \nin particular. As a new trainer, I wanted to steel \nmy resolve in a harsh environment before starting.",
+      "choice_data_list": [
+        "(Aiming for the howling winds of Erimo!)"
+      ]
+    },
+    {
+      "text": "The day after arrival. I headed to the mountain in the morning using \na hiking trail. The Hidaka Mountains were rugged, but that meant \ntheir greenery was more lush. I stopped and took a deep breath……",
+      "choice_data_list": [
+        "Haa…… The air is refreshing——"
+      ]
+    },
+    {
+      "text": "(Rustle rustle……)"
+    },
+    {
+      "name": "???",
+      "text": "…………",
+      "choice_data_list": [
+        "Uwah!?"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Ah……! I'm sorry for surprising you. \nPlease, don't let it bother you…… Please excuse me——",
+      "choice_data_list": [
+        "Ah, that way is……!"
+      ]
+    },
+    {
+      "text": "An Uma Musume suddenly dropped down from a tree. \nThat in itself had been surprising, but then she ran \noff in to the mountains, leaving the trail behind.",
+      "choice_data_list": [
+        "(I'm worried she might get lost……!)",
+        "(I'm worried she might get lost……!)"
+      ]
+    },
+    {
+      "text": "——But, I lost sight of her immediately. Checking my location \nvia smartphone, it seemed like this was far as I could \ngo and still be able to return to the trail safely……"
+    },
+    {
+      "text": "(……Screeeech……) (Grooowl………………) \n(Rustle…… rustle rustle…… rustle……)",
+      "choice_data_list": [
+        "…………I-I should head back"
+      ]
+    },
+    {
+      "text": "Just then——I caught movement out of the side of \nmy eye. For a split second, I braced myself…… but \nit was just a fox. But it looked incredibly thin……",
+      "choice_data_list": [
+        "Wah, it's coming this way……!"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "——Stay there, keep your distance please.",
+      "choice_data_list": [
+        "Uwaaaaah～～!?!?"
+      ]
+    },
+    {
+      "name": "Ezo Red Fox",
+      "text": "Kyaaan……!"
+    },
+    {
+      "name": "???",
+      "text": "……Alright, it's okay now. \n……I'm sorry, for scaring you again……"
+    },
+    {
+      "name": "???",
+      "text": "But the Ezo Red Fox often carry a parasite known as Echinococcus. \nIf it were to infect you, it would be extremely dangerous……",
+      "choice_data_list": [
+        "Thank you…… for warning me",
+        "Thank you…… for warning me"
+      ]
+    },
+    {
+      "text": "But…… that fox's coat was quite dirty and it seemed \nrather listless. Maybe it approached me looking for food?",
+      "choice_data_list": [
+        "……Will it be okay?"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Well…… \n……It probably won't survive the summer.",
+      "choice_data_list": [
+        "Eh……——"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "Around this time of year, there should be plenty of food \navailable in the area. But even then, to be in that state……",
+      "choice_data_list": [
+        "No way……"
+      ]
+    },
+    {
+      "name": "???",
+      "text": "……It really is quite sad, isn't it? \nI feel the same. However, there is more than just sorrow in this."
+    },
+    {
+      "name": "???",
+      "text": "It will——in time, become the soil that nurtures a new life. As a \npart of the mountain…… it will experience a different kind of summer……"
+    },
+    {
+      "text": "I could feel my chest tighten. What I was seeing wasn't \njust simply nature…… it was a land formed by the life cycles \nof everything that had been nurtured on this mountain.",
+      "choice_data_list": [
+        "(This girl…… already understands that)"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Sorry for the late introduction. \nMy name——is Daring Tact."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "By the way…… there's something I want to ask you. \nYou were chasing after me…… right? Why was that?",
+      "choice_data_list": [
+        "I was worried…… so I followed you",
+        "I was worried…… so I followed you"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Huh? …………! O-Oh, of course. It looked like I was leaving the \ntrail, didn't it?……I'm sorry, for making you worry about me."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Please don't worry. I'm very familiar with this \nmountain…… I've been playing here since I was a child, \nso I'm used to it. You could almost call it my garden.",
+      "choice_data_list": [
+        "I see…… if you're okay then I'll head back",
+        "I see…… if you're okay then I'll head back"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ah…… please wait! If you're okay with \nit, how about stopping by my campsite?"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "You're probably tired from climbing the mountain trail, right? It's close \nto here so how about taking a breather there before heading back?",
+      "choice_data_list": [
+        "I'll take you up on that offer"
+      ]
+    },
+    {
+      "text": "And so I followed her, climbing the mountain path——suddenly \nthe view opened up and a refreshing breeze washed over me.",
+      "choice_data_list": [
+        "Waah…… what an amazing view!",
+        "Waah…… what an amazing view!"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Right? ……Here, have some water. It's from a nearby spring, but \nit's being managed and the water has been boiled, so don't worry.",
+      "choice_data_list": [
+        "Thank you……!"
+      ]
+    },
+    {
+      "text": "The clean water seemed to instantly wash away my \nfatigue from walking the mountain trail. But what \nsoothed me the most…… was the magnificent view before me.",
+      "choice_data_list": [
+        "It's really…… wonderful",
+        "It's really…… wonderful"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Fufu, have you taken a liking to it? \nI love the view from here too…… so I set up my camp here.",
+      "choice_data_list": [
+        "Ohh——Ah, that bird is……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ah, that's a Hazel Grouse. In Japan, it's only found in Hokkaido. \nHow lucky, you don't see them very often around here……"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "If you're interested in animals…… then this mountain \nalso has Pikas. They're hard to find, but if you \nlook closely at rocks…… you might just see them.",
+      "choice_data_list": [
+        "You're quite knowledgeable, huh?",
+        "You're quite knowledgeable, huh?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Ah…… I just keep talking, sorry…… \nIf there's anything you're curious about, please just ask me."
+    },
+    {
+      "text": "Now that I think about it…… she seems very lady-like, graceful \nand refined like someone from an upper class family——it didn't \nseem to match with her being out in the mountains.",
+      "choice_data_list": [
+        "Is camping your hobby?",
+        "Is camping your hobby?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Rather than a hobby, I'd say it's more like part of my training. \n——Next year, I…… plan on taking the entrance exam for Tracen Academy.",
+      "choice_data_list": [
+        "Eeh, you're one of our examinees!?",
+        "Eeh, you're one of our examinees!?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Our……? \n……Umm, sorry, you're……",
+      "choice_data_list": [
+        "A Tracen Trainer! Here's my badge",
+        "A Tracen Trainer! Here's my badge"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Eh……!! \n……Ah, it's true……"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Wah, you're a Tracen Academy trainer……! \nAmazing……",
+      "choice_data_list": [
+        "Well, I'm just starting though……",
+        "Well, I'm just starting though……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Even then it's still amazing! \nI've heard the Trainer exam is really high level."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "At Tracen Academy, there are so many incredible Uma Musume and \nTrainers that have managed to overcome such a difficult exam……"
+    },
+    {
+      "text": "This girl that was looking at me with admiration \nwas about to take the very exam she mentioned…… \nI was really interested in how she would run.",
+      "choice_data_list": [
+        "I'd really like to see you run",
+        "I'd really like to see you run"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……! Is that okay!? Wah…… by all means, please! \n……Um, if possible…… can you give me some advice too?",
+      "choice_data_list": [
+        "If you don't mind it's from a rookie……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Thank you very much, I'm really happy! \nI've never had any formal instruction before……",
+      "choice_data_list": [
+        "Eh…… what about a club?",
+        "Eh…… what about a club?"
+      ]
+    },
+    {
+      "text": "A \"Development Club\"——as its name implied, was essentially a prep \nschool designed to train kids who aspire to be racers in the future."
+    },
+    {
+      "text": "If you were aiming for Tracen Academy, then joining a Development \nClub would normally be the first thing to do. It was the standard \nroute to learning fundamental skills before the exam一normally."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "No. \n——I've never been a part of a Development Club."
+    }
+  ]
+}

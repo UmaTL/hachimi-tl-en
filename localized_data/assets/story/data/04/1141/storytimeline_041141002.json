@@ -1,0 +1,360 @@
+{
+  "title": "Cry Out, Voice of Fate!",
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "text": "As if guided by a higher power, I agreed to become her trainer. \n……Right, that's what I had said.",
+      "choice_data_list": [
+        "(No, I can't just go with the flow!)",
+        "(No, I can't just go with the flow!)"
+      ]
+    },
+    {
+      "text": "Her abilities, goals, and dreams…… there was so much I \nneeded to know before taking on such an important role. \nIn any case, I needed to have a proper conversation with her.",
+      "choice_data_list": [
+        "(The contract can come after that)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Lunch break in the Trainers' Offices then! \nGot it, I'll bring my lunch!",
+      "choice_data_list": [
+        "Thanks, I'll be waiting"
+      ]
+    },
+    {
+      "text": "And so, during Lunch Break——",
+      "choice_data_list": [
+        "…………………………She's not coming."
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——I can sense Fate from you!",
+      "choice_data_list": [
+        "……!?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "No, that's it, it has to be Fate! Together, let's \ncreate a new future. I will definitely——make you happy!"
+    },
+    {
+      "name": "Horsegirl A",
+      "text": "Eh……♡ \n……Eh, ummm…… then, yes I'd love to……?"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Alright! I'll definitely awaken the 『Voice of Fate』 \nwithin you! Don't take your eyes off me! ……See ya!",
+      "choice_data_list": [
+        "Wait a minute……!",
+        "Wait a minute……!"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Oh, Trainer! Sorry, you had to come and get me. \nBut thanks!",
+      "choice_data_list": [
+        "(She probably didn't mean any harm……)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——I see. You want to know more about me then. \nThat's fine, ask me anything! The 『Voice of Fate』 is telling me!",
+      "choice_data_list": [
+        "Before that, this Voice of Fate……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hm? Ah, that's right. \nRight now, other people can't hear it!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "The Voice of Fate is something that pushes me \ntowards making a choice…… it's a wonderful voice!",
+      "choice_data_list": [
+        "………………Can you be more specific?",
+        "………………Can you be more specific?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hmmm? I get asked that a lot, but that's really hard, you know? Anyways, \nthe decisions made by the Voice of Fate always lead to good results!"
+    },
+    {
+      "text": "……So to summarize, it's a voice only Epiphaneia \ncan hear. She places great importance on it and \nit plays a major role in the choices she makes.",
+      "choice_data_list": [
+        "Then, choosing me too……?",
+        "Then, choosing me too……?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "That's right! The Voice of Fate pushed me in that direction! When \nI thought you'd be good, it told me that I was absolutely correct!",
+      "choice_data_list": [
+        "(W-With just that rough outline……)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "And, anything else? \nYou can ask me anything!",
+      "choice_data_list": [
+        "Then…… what's your dream?",
+        "Then…… what's your dream?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "To give this Voice of Fate to everyone!",
+      "choice_data_list": [
+        "…………Huh?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "If I run and win, then everyone will know me. \nBy watching me, they will feel that Fate. By doing that——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Within everyone, that \"Voice\" will awaken, and help push \nthem forward! ——Just like me! How's that? Awesome, right!?",
+      "choice_data_list": [
+        "I-I suppose……?",
+        "I-I suppose……?"
+      ]
+    },
+    {
+      "text": "I wanted to win the 『Japan Derby』 to prove myself…… she had a dream of \nher own, even if it wasn't something as simple to understand as mine."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hey! With this, are you better able to understand me? Next, I'll show \nyou want I can do! Let's get to it, starting with training tomorrow!",
+      "choice_data_list": [
+        "……! Yeah, let's do it!",
+        "……! Yeah, let's do it!"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Alright! Then, after school tomorrow! \nYou decide what I should do! I'll be looking forward to it, okay!?"
+    },
+    {
+      "text": "The next day, after school. I had enthusiastically put together a \ntraining menu for her and was waiting where we agreed to meet, but……",
+      "choice_data_list": [
+        "…………………………She's not coming."
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hmm, hmm, Hmm-hmm♪",
+      "choice_data_list": [
+        "Epi…… having fun I see",
+        "Epi…… having fun I see"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ooooh～! I was just thinking about seeing you! Look, this will \ndefinitely be tasty——it's the 『Legendary Yakisoba Bread』!",
+      "choice_data_list": [
+        "The Legendary Yakisoba Bread?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "It's this, this! Rumors were swirling all around the \nstudent store. That amongst the normal Yakisoba Bread, \noccasionally something top-class would get mixed in!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "And then, earlier when my stomach was rumbling, at that \ntiming, I could hear the Voice of Fate! The one I happened \nto get my hands on, had the 『Legendary』 seal on it♪",
+      "choice_data_list": [
+        "That's really lucky. By the way——",
+        "That's really lucky. By the way——"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Oh? \nOooh! Oooooh～～!?",
+      "choice_data_list": [
+        "Ahhhh…………"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Don't hold back and take it! \nThe Voice of Fate said it would be better that way, Kris S!",
+      "choice_data_list": [
+        "(That's…… Symboli Kris S!)"
+      ]
+    },
+    {
+      "text": "An elite competitor that won the year end Grand Prix \n『Arima Kinen』 and historic 『Tenno Sho (Autumn)』——Both \nprestigious G1 races——in consecutive years."
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "……Epi. Who's that trainer?"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "That's my trainer! \n……Ah, don't worry. I've got one more Legendary Bread♪"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "——……I see. \nEpi's been in your care.",
+      "choice_data_list": [
+        "Umm…… how do you know each other?",
+        "Umm…… how do you know each other?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Kris S is my master!",
+      "choice_data_list": [
+        "Eh, but Cesario is too…… right?",
+        "Eh, but Cesario is too…… right?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Cesario and Kris S, it means I have two masters! \nThe Voice of Fate told me these two would be good!",
+      "choice_data_list": [
+        "I see, so it was the Voice again……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hey, Kris S, after this, you're training right? Me too! \nLet's do it together! That's fine, right? Trainer!",
+      "choice_data_list": [
+        "(Oh, so she DID remember……)",
+        "(Oh, so she DID remember……)"
+      ]
+    },
+    {
+      "text": "It was completely different from what I had planned but…… \nAt Epiphaneia's earnest request, it was decided that it \nwould be a joint training session with Symboli Kris S."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "……150! ……151! 152～～～!!",
+      "choice_data_list": [
+        "(Amazing, with that much weight……!)"
+      ]
+    },
+    {
+      "text": "Just looking at her like this, Epiphaneia was already \nabove average in every category. And among those—— \nHer power in particular was a sight to behold."
+    },
+    {
+      "text": "To be specific, rather than raw physical strength, it \nwas more like explosive power when focused in a direction. \nThis was also something I felt when she was running.",
+      "choice_data_list": [
+        "(It could become her weapon)",
+        "(It could become her weapon)"
+      ]
+    },
+    {
+      "text": "Next, I had them do 200 m sprints. She was sprinting at a pace \nthat would easily exhaust a girl that hadn't debuted yet——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Phew～～……! \n——How was that, Trainer!? I'm amazing, aren't I!?",
+      "choice_data_list": [
+        "(Oooh, she wasn't breathing hard at all!)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Dariyaaaaaaaaa!!!!"
+    },
+    {
+      "text": "With her incredible leg strength, she was able to \neffortlessly charge up the steep incline. Epiphaneia's \npotential was——without a doubt——extraordinary.",
+      "choice_data_list": [
+        "(But still……)"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "…………——",
+      "choice_data_list": [
+        "(As expected, she was unflustered)",
+        "(As expected, she was unflustered)"
+      ]
+    },
+    {
+      "text": "Epiphaneia was amazing. However, the fact that Symboli Kris S was \nbreezing through this tough regimen proved how incredible she was.",
+      "choice_data_list": [
+        "(Reaching her will be tough)",
+        "(Reaching her will be tough)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Trainer! You understand how amazing I am, right!? \nLet's finish up for the day! See you after school tomorrow!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Good work! \nKris S, let's eat together!",
+      "choice_data_list": [
+        "(……I'll have to find it tomorrow……)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Trainer! \nI'm done warming up!",
+      "choice_data_list": [
+        "(Huh!? She's here this time……!)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "That's right! I changed up the menu, but that's fine, right!? \n——It's a match race against Kris S!",
+      "choice_data_list": [
+        "………………Excuse me!?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ah, she's here! Kris S, I…… definitely won't lose! \nAlllllllright, let's start!",
+      "choice_data_list": [
+        "Wait wait wait! Just hold on!",
+        "Wait wait wait! Just hold on!"
+      ]
+    },
+    {
+      "text": "The difference between Symboli Kris S and Epiphaneia \nright now was just too much. It wouldn't be a stretch \nto say she had virtually no chance of winning.",
+      "choice_data_list": [
+        "Umm, is there a reason for this?",
+        "Umm, is there a reason for this?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nope! But the Voice of Fate says it would be better to do it! \nIn other words, it means I can win!",
+      "choice_data_list": [
+        "No no, you must have heard wrong——"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Nope, there's no way it's wrong!",
+      "choice_data_list": [
+        "Eh……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "When I think about winning, the Voice of Fate pushes me forward. \nThen I can definitely win. Definitely!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I am strong. I am right! \nThe Voice of Fate says so. That's why——I'll win!"
+    },
+    {
+      "text": "——She was overflowing with self-confidence. \nEven though I knew it was baseless…… I was overwhelmed."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uwoaaaaaaaaaaa!!! ——Ah, that's right! \nI'll win, win…… Win, win, winnnnn!",
+      "choice_data_list": [
+        "(There's that explosive strength……!)"
+      ]
+    },
+    {
+      "text": "Epiphaneia ran past at blazing speed. Her momentum was incredible—— \nMy heart soared. Maybe, just maybe…… she really could——!"
+    }
+  ]
+}
