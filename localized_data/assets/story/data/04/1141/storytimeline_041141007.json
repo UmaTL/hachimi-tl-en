@@ -1,0 +1,269 @@
+{
+  "title": "Go Forth with the Voice of Fate!",
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Epiphaneia",
+      "text": "Uwoooooooh!! Last Spuuuuuuuuuurt!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Mmmm——!! \nThe mountain air feels great, Trainer!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Huh, Trainer? Where did you go?",
+      "choice_data_list": [
+        "……Why are we mountain climbing……?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Of course, to build leg strength and endurance! \nSince the Voice of Fate told me to push myself as hard as possible!"
+    },
+    {
+      "text": "Epiphaneia was in top form even during the summer training \ncamp. After hearing the Voice of Fate, we had gone for a \nlong-distance swim and then went mountain climbing."
+    },
+    {
+      "text": "The only saving grace was that she wasn't \nleaving me behind, she was making sure I kept up.",
+      "choice_data_list": [
+        "(……I'll just do what I can!)",
+        "(……I'll just do what I can!)"
+      ]
+    },
+    {
+      "text": "Since she seemed to be achieving greater results \nby training out in nature, I really wanted to find \nplaces which could build her skills more effectively——"
+    },
+    {
+      "text": "With that in mind, I focused on searching, but——"
+    },
+    {
+      "text": "Embarrassingly, I just ended up lost in the forest. My smartphone \nhad no signal so I couldn't contact anyone. What should I do——"
+    },
+    {
+      "name": "Pack of Wild Dogs",
+      "text": "(Grrrrrrrrr……)",
+      "choice_data_list": [
+        "(That sound…… wild dogs——!?)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "What did you say!? Trainer hasn't come back yet!?"
+    },
+    {
+      "name": "Trainer Colleague",
+      "text": "Yeah. I thought for sure they were with you though…… \nIt might be better to start looking for them."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "In that case, I'll be the one to go!! ——……That way!"
+    },
+    {
+      "name": "Trainer Colleague",
+      "text": "Eeh!? That way?……How do you know that!?"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I just do! \nTrainer is——my Fate!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Even the first time I met them 『This way!』 is what I felt! \nEven now I can hear it! There's no way it's wrong……!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Uwooooooooooh!! Just wait for me, Trainer!!"
+    },
+    {
+      "name": "Pack of Wild Dogs",
+      "text": "(Sniff sniff…… Grrr……)"
+    },
+    {
+      "text": "A bead of sweat trickled down my cheek. It probably wasn't my imagination \nthat the pack was getting closer——they were tracking me like prey.",
+      "choice_data_list": [
+        "(——A cliff!? A dead end——)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Found you!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Just like I thought! You really are there, Trainer!",
+      "choice_data_list": [
+        "(Epi!?)"
+      ]
+    },
+    {
+      "text": "A familiar voice rang out from below the cliff."
+    },
+    {
+      "text": "The question of how she found this place didn't even \ncross my mind. 『Of course』——It was her that I heard."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Just hold on! I'll be there soon!",
+      "choice_data_list": [
+        "(Don't come here……! The dogs!)",
+        "(Don't come here……! The dogs!)"
+      ]
+    },
+    {
+      "text": "I'm glad she found me, but I couldn't put her in danger. Since I \ncouldn't speak, I hurriedly shook my head and made an X with my hands."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Eh? I can't? Why——"
+    },
+    {
+      "name": "Pack of Wild Dogs",
+      "text": "(Grrrrrrrr!!)",
+      "choice_data_list": [
+        "Hii……!"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "! I see, some wild dogs are nearby…… \nIn that case——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "There's only one choice! \nJump down, Trainer! I'll catch you for sure!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "It's fine! \nI won't——Lose hold of my Fate!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Come, Trainer! To me!!"
+    },
+    {
+      "text": "I couldn't hesitate——No, all my hesitation vanished \nwhen she held out her arms. I promised to be with \nher until the day the world overflowed with Fate.",
+      "choice_data_list": [
+        "(I believe in Epi!!)",
+        "(I believe in Epi!!)"
+      ]
+    },
+    {
+      "text": "I ran and jumped off the cliff. \n——Everything seemed to move in slow motion."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Got you!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "You're not hurt are you, Trainer?",
+      "choice_data_list": [
+        "No, my legs gave out…… What about you?",
+        "No, my legs gave out…… What about you?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Fine of course! If it's just you, \nthen I can catch you as many times as it takes!"
+    },
+    {
+      "text": "(Hyuu…… Boom! Boom! Boom!)"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "The sound of fireworks……! \nThat's right, tonight there was suppose to be a fireworks show.",
+      "choice_data_list": [
+        "Sorry, because of me……",
+        "Sorry, because of me……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "? What are you saying? Oop——"
+    },
+    {
+      "text": "Effortlessly cradling me in her arms, Epiphaneia ran \nthrough the night. Without hesitation, straight ahead——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Even without those fireworks……!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Look!! The stars are this beautiful!!"
+    },
+    {
+      "text": "The sight before me took my breath away. \nShe always exuded a radiance that made my heart soar——"
+    },
+    {
+      "text": "Like a comet shining bright in the center of the star-filled sky.",
+      "choice_data_list": [
+        "……You're right",
+        "……You're right"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Aah, that look!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "It's the same as when you said 『I'm glad we can spend time together』! \nYes! I was able to see it again!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ever since then, I've wanted to see more of \nTrainer's faces! Knowing that there might be so \nmany expressions that showed we had the same feelings!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Your excited face, your surprised face, your embarrassed face. \nI've come to like them all! But, really——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "The one right now…… is the one I love the most!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Hey——what are you feeling right now?"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "That expression, I want to see it as much as I can. \nTell me, Trainer!"
+    },
+    {
+      "text": "I take a moment to reflect on it. \nThat time before, and now, both times what I felt was——",
+      "choice_data_list": [
+        "Perhaps, it's happiness"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——!! An expression of happiness!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I see……! \nThat must be why I'm so strongly drawn to that expression!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Me being there was able to bring you joy——Something like that, \nit's no wonder I would want to see it again and again!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Trainer!! \nThat face overflowing with joy, and so many others!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "From now on, show me more and more!"
+    },
+    {
+      "text": "From now on——I'd probably get dragged around a lot. And things may \nget tough. But, yes…… from now on. I think I'll be with her forever.",
+      "choice_data_list": [
+        "(To see where that sparkling comet goes)"
+      ]
+    },
+    {
+      "text": "The brilliance of the stars that night were \netched in to my heart, and they would never fade."
+    }
+  ]
+}

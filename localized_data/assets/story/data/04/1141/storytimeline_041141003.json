@@ -1,0 +1,230 @@
+{
+  "title": "Believe in the Voice of Fate!",
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Epiphaneia",
+      "text": "Haa…… haa…… \n……",
+      "choice_data_list": [
+        "(Epi……)"
+      ]
+    },
+    {
+      "text": "She had lost. After running at full speed without \nholding back, she had run out of stamina…… in the \nblink of an eye she was overtaken——an utter defeat."
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Running wild——By running so unrestrained, you cannot win. \nNot just against me…… against anyone."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "…………——",
+      "choice_data_list": [
+        "Ah……!"
+      ]
+    },
+    {
+      "text": "Before I realized it, the sun was setting. Up until now I had only \nseen her upbeat side but…… right now, just what was she feeling?"
+    },
+    {
+      "text": "Considering how confident she had been, this defeat must have come \nas quite the shock. I wonder if she's frustrated because of it……",
+      "choice_data_list": [
+        "Epi……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Oh! What's up!?"
+    },
+    {
+      "text": "It almost seems like she had already come to terms with her \nown defeat. Her composure was a little surprising, but…… \nThat made it easier to discuss the reasons for her defeat.",
+      "choice_data_list": [
+        "This time, you lost because……",
+        "This time, you lost because……"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "It just means now wasn't the time!",
+      "choice_data_list": [
+        "Eh?"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I will win. I will definitely win! \nSo, this time, I just happened to lose.",
+      "choice_data_list": [
+        "But…… we should probably analyze——"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "There's no need, I just win next time! \nThe Voice of Fate will definitely say that!",
+      "choice_data_list": [
+        "That alone won't change the outcome",
+        "That alone won't change the outcome"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "It will change! As I continue forward, the scenery will change! \nAs long as I keep moving forward, I can even change the world!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "For someone loved by Fate like me, nothing is impossible! \nTomorrow's me——will be stronger!!"
+    },
+    {
+      "text": "I couldn't say anything. She challenged a higher ranking \nopponent with the intentions of winning, and was defeated. \nBut even now, she hadn't lost confidence——not even a little.",
+      "choice_data_list": [
+        "(Overconfident. But I couldn't deny it)"
+      ]
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "……Oh! I can hear the Voice of Fate! \nLet's go!"
+    },
+    {
+      "text": "……She called it the Voice of Fate, but I thought it was merely \nintuition. And if it was wrong, that she could pass it off as fate.",
+      "choice_data_list": [
+        "(But it wasn't something so shallow)"
+      ]
+    },
+    {
+      "text": "That voice was her conviction itself. She genuinely \nbelieved. That belief, with absolute certainty, \nthat she was correct——it would never waver.",
+      "choice_data_list": [
+        "(How should I guide someone like that?)",
+        "(How should I guide someone like that?)"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Trainer. \n……About Epi-san, are you not going to chase her?",
+      "choice_data_list": [
+        "Cesario……"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "I didn't want to get in the way so I was considering not saying \nanything, but…… I've been secretly watching over both of you.",
+      "choice_data_list": [
+        "……Sorry that you saw that.",
+        "……Sorry that you saw that."
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Oh, no…… Epi-san, once she decides on something she goes straight \nfor it…… getting dragged along like that, I'm no different."
+    },
+    {
+      "name": "Cesario",
+      "text": "But, even then…… it's because Epi-san is that way. That we end \nup wanting to see what the future holds for her, right? ……Look."
+    },
+    {
+      "text": "Even though she just lost to Symboli Kris S, Epiphaneia \nwas already training together with her. ……Or rather——"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——……Haaa…… haaa……! \n……I see, so just like Kris S, I need to step in more……——",
+      "choice_data_list": [
+        "(……——She's just tagging along?)"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "Kris S, just by being an example. And I, with gentle words…… \nBoth of us, are guiding Epi-san. ——Drawn together by her Fate.",
+      "choice_data_list": [
+        "Fate……"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "When I was reaching out to girls who hadn't debuted, \ntrying to learn how to instruct…… Epi-san volunteered \nherself. ——Saying 『I could feel Fate』"
+    },
+    {
+      "name": "Cesario",
+      "text": "At first I was confused. But, Epi-san, worked hard to follow \nmy teachings…… And with Kris S, she just kept sticking to her."
+    },
+    {
+      "name": "Cesario",
+      "text": "Without faltering at all…… always believing in herself \nand moving forward. With that incredible drive, \njust how many walls would she smash through……?"
+    },
+    {
+      "name": "Cesario",
+      "text": "Even still, someday she'll hit a wall she can't break through. \nAt that time, what she needs won't be fellow competitors like us…… \nShe'll need a guiding hand to help temper that flame inside."
+    },
+    {
+      "name": "Cesario",
+      "text": "And now…… you appeared. \n——From that girl herself, fate has called you……",
+      "choice_data_list": [
+        "But, there's…… no basis for that……"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "It shouldn't have been one-sided. Trainer too, you felt \nsomething too, which is why you're here right? ……And even now.",
+      "choice_data_list": [
+        "Felt something……"
+      ]
+    },
+    {
+      "name": "Cesario",
+      "text": "If that's the case, then just a little more. \nJust a little more is fine——just try thinking about Epi-san?"
+    },
+    {
+      "text": "——Something I felt from Epiphaneia. I don't know if this would \ncount as that fateful something. But…… it's true there was something.",
+      "choice_data_list": [
+        "(That explosive run——can't be ignored)"
+      ]
+    },
+    {
+      "text": "The thing I felt from her…… It was \"gravitas\". I \nwas drawn by her potential…… and her energy…… before \nI realized it, I'd already gotten dragged in to it.",
+      "choice_data_list": [
+        "But…… things need to change",
+        "But…… things need to change"
+      ]
+    },
+    {
+      "text": "If I let her call all the shots, she wouldn't be able \nto fully utilize her potential. If I couldn't guide \nher effectively——I might as well step down as a trainer.",
+      "choice_data_list": [
+        "(I need to challenge myself too——)"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "…… ……。\n…………",
+      "choice_data_list": [
+        "Kris S, I have a request",
+        "Kris S, I have a request"
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "……What?",
+      "choice_data_list": [
+        "Have another match race with Epi"
+      ]
+    },
+    {
+      "text": "If I was able to guide her until the match and she \ncould win against Symboli Kris S——then I could become \nworthy of the title, trainer, in the truest sense."
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "…………She cannot win. \nAre you——looking for an excuse?"
+    },
+    {
+      "text": "Her sharp gaze pierced me. Using the loss as an excuse to step down…… \nThat's what she probably thought. However, my reason was different.",
+      "choice_data_list": [
+        "I'm just believing in her \"Voice\"",
+        "I'm just believing in her \"Voice\""
+      ]
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "——…………"
+    },
+    {
+      "name": "Symboli Kris S",
+      "text": "Understood. One month from now. \nTry to surpass me."
+    }
+  ]
+}

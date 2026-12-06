@@ -1,0 +1,320 @@
+{
+  "title": "Call of the \"Wild\"",
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "text": "——Civilization was as ephemeral as heat shimmer on the horizon. \nWhen one places themself in the harshness of nature, this becomes clear."
+    },
+    {
+      "text": "There was no warm bed. No walls, no ceiling to shelter from the elements. \nWithout a strong will to survive, one would simply wither away."
+    },
+    {
+      "text": "Yes. To walk the game trails, forage, soak in \nthe muddy waters. Those who cannot, simply fade——",
+      "choice_data_list": [
+        "(I'm…… so thirsty……!)"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Trainer-san! The water has finished boiling! \nHow about a cup of mugwort tea?"
+    },
+    {
+      "text": "……All of this was to return to the \"Wild\". All to get a \nlittle closer to that \"perspective\" that Daring Tact possessed."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……So you're looking to learn true survival \nskills——is that correct? Trainer-san.",
+      "choice_data_list": [
+        "I want to share your perspective",
+        "I want to share your perspective"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Hmmm…… Well, there is a perfect place for that. \nIt's just——it would end up being quite a long trip, is that fine?",
+      "choice_data_list": [
+        "Of course!"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "——I understand. In that case, let's head there. \nTo me, it's a mountain filled with memories."
+    },
+    {
+      "text": "And the place we headed——Daring Tact's hometown. This was the mountain \nwhere she had first attempted her own \"Overnight Survival\" challenge."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Suu-, Haa-……Yeah, this is nostalgic. \nThe scents in the air are the same as from back then——",
+      "choice_data_list": [
+        "(……But, with no equipment?)"
+      ]
+    },
+    {
+      "text": "Yep. This time, aside from a supply of drinking water, no modern \nconveniences——not even a knife. This was survial in the literal sense."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Alright. First, we need to build a shelter to sleep in. \nWe'll need to gather branches and leaves to use as materials too.",
+      "choice_data_list": [
+        "Gather them without tools?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "It'll be fine. \nLet's find some good stones together.",
+      "choice_data_list": [
+        "S-Stones……!?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Yes. We'll make stone tools out of them. \nAh, I'll show you how, of course. Don't worry!"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Do you understand, Trainer-san? The trick to it is to \npick a stone that is hard and has a very fine texture."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Starting with the shape and size, each stone has its own distinct \ncharacteristics. Figuring that out is part of the fun though.",
+      "choice_data_list": [
+        "S-So hard……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "I'm sure it's like that for everyone. \nI struggled too in the beginning."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "When you're breaking them apart, often it doesn't \nquite take the shape you wanted…… Even if you polish \nit, it might be too fragile to be practical."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "But——it'll be fine. Trainer-san, \nI think you'll gradually be able to sense it too.",
+      "choice_data_list": [
+        "Sense it……?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Yes. It's difficult to express in words but…… By seeing them, touching \nthem, you'll gradually be able to tell if a given stone can be used."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "After all, it's not like I'm using superpowers or \nanything…… It's just a matter of one's past experiences, \neventually some things become second nature.",
+      "choice_data_list": [
+        "(I see, it'll be a long road……)"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "The trick to starting a fire is to start slowly, then gradually \nincrease the speed…… And rub, rub, rub! Do your best please!",
+      "choice_data_list": [
+        "Funnununununu……!"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Ah, smoke is coming out! As expected, you did well!"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "This stream has always been a good source of food. \n——Ah. Look over there, Trainer-san. It's a big cicada!",
+      "choice_data_list": [
+        "……T-That's not food, right?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Eh? Aah, no, it's not! \nI just thought it could be used as bait for fishing, that's all.",
+      "choice_data_list": [
+        "That's a relief……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "But, that's a great idea! They are well-known for their nutritional value…… \nTrainer-san, you're settling in quite naturally, aren't you!?",
+      "choice_data_list": [
+        "(……Should I be happy about that?)"
+      ]
+    },
+    {
+      "text": "Even though it was a struggle, I gradually \nacquired survival skills. However——"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Hmmm. This stone is pretty good. \nSuitable as a hammering tool",
+      "choice_data_list": [
+        "(……She can notice that too……)"
+      ]
+    },
+    {
+      "text": "It was her own unique sense. I couldn't yet \nsee nature from Daring Tact's 『Perspective』"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Well then, shall we move on to \nthe Finale of this Survival camp?",
+      "choice_data_list": [
+        "The Final Trial, you could say",
+        "The Final Trial, you could say"
+      ]
+    },
+    {
+      "text": "Today is the final day. My challenge was to successfully \nreach the designated point in the mountains. It was a \nchallenge that Daring Tact had also undertook before."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "It'll be quite the long trek, but with the skills you've \nlearned so far, you should be fine. ……Let's do our best together!"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Phew…… we've made good progress so far. \nTrainer-san, can you get our bearings now?",
+      "choice_data_list": [
+        "Uhhh…… That way is North!"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "That's correct! If you look at the trees or under rocks, the side \nwith more moss is North. You've properly memorized this method!"
+    },
+    {
+      "text": "Although the route involved walking through the mountains for \nan entire day, I was able to make my way without issue——"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……The terrain has changed since before. \nThis used to be just a slope…… but now it's a sheer cliff.",
+      "choice_data_list": [
+        "We can't continue this way……"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……………… \nAnyways, let's head back and set up camp for now."
+    },
+    {
+      "text": "We came so far, only to be blocked. Maybe, in the end, nature \nwould not smile on me——at least not the same way it does for her.",
+      "choice_data_list": [
+        "I knew it wouldn't be so easy",
+        "I knew it wouldn't be so easy"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……That's not true. \nEven I have only just begun to understand nature."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Back when I first came here…… the very first night, \nI ended up crying. It was so dark, and I felt so uneasy.",
+      "choice_data_list": [
+        "Eh…… you did?",
+        "Eh…… you did?"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Yes. Even if it's somewhere you're familiar with, \nstaying overnight makes for a different experience. Even \nthe smallest sound terrified me, and I couldn't sleep."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "However…… at some point I realized. The mountains, nature—— \nThey weren't making these sounds to frighten me."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Nature is just there. It is neither friend nor foe. \nThat finding it terrifying was just me creating my own problem."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "That's why, I just see it how it is. And then, just \nbecome a part of it. I just become a part of nature."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "And in that moment, for the first time, feel that nature \nsustains us. It shows us the path to grow——That's what I believe.",
+      "choice_data_list": [
+        "(See nature…… as it is)"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Once again, how are you feeling, Trainer-san? Of course, \nturning back without forcing yourself is also a valid option.",
+      "choice_data_list": [
+        "……No. Just one moment"
+      ]
+    },
+    {
+      "text": "I remembered what she said yesterday. Just see it as it is. \nOnly then can you see the path foward. Then——",
+      "choice_data_list": [
+        "……There are lots of vines",
+        "……There are lots of vines"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "It's kudzu. It's quite strong. \nThough, it's not quite sturdy enough to hold a person's weight.",
+      "choice_data_list": [
+        "……But, we can make it work"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "! ……Then, what do you plan to do?",
+      "choice_data_list": [
+        "Twist them together——and make a rope!"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……That's amazing! Trainer-san!"
+    },
+    {
+      "name": "Daring Tact",
+      "text": "……Alright! It's nicely secured! \nLooks like it'll work, Trainer-san!"
+    },
+    {
+      "text": "And so, after having managed to overcome the \nfinal obstacle, we reached our destination."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "——That was well done, Trainer-san. \nYou've finally made nature your ally.",
+      "choice_data_list": [
+        "I think I'm starting to see",
+        "I think I'm starting to see"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Fufuu. Yes, truly."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "…………Oh? That's……——!"
+    },
+    {
+      "text": "When I turn to look……一 \nI see several stone tools at the base of a tree."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "I knew it! This is…… in the past, I left these here as proof \nI had made it. Ohhh…… Fufufuu, to think they'd still be here……!",
+      "choice_data_list": [
+        "Then, mine too",
+        "Then, mine too"
+      ]
+    },
+    {
+      "text": "I placed my stone tools down right next to Daring Tact's."
+    },
+    {
+      "name": "Daring Tact",
+      "text": "Fufu——looks like there's two mountains now.",
+      "choice_data_list": [
+        "Someday, I want to come back here",
+        "Someday, I want to come back here"
+      ]
+    },
+    {
+      "name": "Daring Tact",
+      "text": "That's true…… I would too."
+    }
+  ]
+}
