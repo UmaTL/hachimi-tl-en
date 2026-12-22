@@ -1265,7 +1265,7 @@
     "Error0003": "To Title",
     "Error0012": "That's your own ID.",
     "Error0014": "Communication error",
-    "Error0015": "Communication error\nCode: 102",
+    "Error0015": "Communication error\nCode: {0}",
     "Error0016": "Unexpected error",
     "Error0017": "To Store",
     "Error0018": "An error occurred while\ncommunicating with the server.",
